@@ -12,13 +12,13 @@ export class ExperienceComponent implements AfterViewInit {
     {
       title: 'Software Developer Co-op',
       subtitle: 'London Computer Systems',
-      date: 'May 2025 - August 2025',
+      date: 'May 2025 - August 2025, January 2026 - Present',
       image: 'assets/images/LCS.jpg',
       details: [
-        'Improved performance and maintainability of Rent Manager Express (RMX) by refactoring and optimizing Angular front-end components and corresponding C# backend controllers and providers, reducing redundant API calls and leveraging existing business logic.',
-        'Resolved several bug tickets, contributing to product stability and a smoother user experience.',
-        'Refactored legacy code to align with modern best practices, improving scalability and maintainability within an enterprise application.',
-        'Collaborated closely with cross-functional teams in an Agile environment, participating in sprint planning, daily stand-ups, and code reviews.'
+        'Improve performance and maintainability of Rent Manager Express (RMX) by refactoring and optimizing Angular front-end components and corresponding C# backend controllers and providers, reducing redundant API calls and leveraging existing business logic.',
+        'Develop full-stack solutions for feature parity with legacy platforms while resolving frontend and backend defects',
+        'Refactor legacy code to align with modern best practices, improving scalability and maintainability within an enterprise application.',
+        'Collaborate closely with cross-functional teams in an Agile environment, participating in sprint planning, daily stand-ups, and code reviews.'
 
       ],
       flipped: false,
