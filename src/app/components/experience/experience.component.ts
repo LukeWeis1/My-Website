@@ -15,11 +15,9 @@ export class ExperienceComponent implements AfterViewInit {
       date: 'May 2025 - August 2025, January 2026 - Present',
       image: 'assets/images/LCS.jpg',
       details: [
-        'Improve performance and maintainability of Rent Manager Express (RMX) by refactoring and optimizing Angular front-end components and corresponding C# backend controllers and providers, reducing redundant API calls and leveraging existing business logic.',
-        'Develop full-stack solutions for feature parity with legacy platforms while resolving frontend and backend defects',
-        'Refactor legacy code to align with modern best practices, improving scalability and maintainability within an enterprise application.',
-        'Collaborate closely with cross-functional teams in an Agile environment, participating in sprint planning, daily stand-ups, and code reviews.'
-
+        'Delivered end-to-end features for Rent Manager Express from product analyst specifications by translating Zeplin mockups into responsive Angular frontends and developing ASP.NET Core APIs with custom SQL queries',
+        'Improved application performance and maintainability by refactoring and optimizing Angular front-end components along with corresponding C# backend controllers and providers, reducing redundant API calls while leveraging existing business logic',
+        'Troubleshot and resolved complex full-stack bugs, ensuring seamless feature parity with legacy platforms and improving overall application stability'
       ],
       flipped: false,
       heights: { frontHeight: 0, backHeight: 0, maxHeight: 0 }
