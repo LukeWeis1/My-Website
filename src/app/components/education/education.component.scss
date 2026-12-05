@@ -9,11 +9,44 @@
   margin-right: 30px;
   margin-top: 60px;
   margin-bottom: 60px;
+
+  h4 {
+    margin-bottom: 12px;
+  }
+
+  .certificate {
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
 }
 
 .title{
     font-size: 30px;
     font-weight: bold;
+}
+
+.coursework-group {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.coursework-label {
+    font-size: 25px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+.coursework-group .coursework-label:first-child {
+    margin-top: 4px;
+}
+
+.coursework-list {
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1.4;
 }
 
 #education{

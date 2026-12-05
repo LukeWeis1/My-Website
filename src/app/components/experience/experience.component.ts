@@ -12,7 +12,11 @@ export class ExperienceComponent implements AfterViewInit {
     {
       title: 'Software Developer Co-op',
       subtitle: 'London Computer Systems',
-      date: 'May 2025 - August 2025, January 2026 - Present',
+      dates: [
+        'May 2025 - August 2025',
+        'January 2026 - May 2026',
+        'August 2026 - December 2026'
+      ],
       image: 'assets/images/LCS.jpg',
       details: [
         'Delivered end-to-end features for Rent Manager Express from product analyst specifications by translating Zeplin mockups into responsive Angular frontends and developing ASP.NET Core APIs with custom SQL queries',
@@ -25,7 +29,7 @@ export class ExperienceComponent implements AfterViewInit {
     {
       title: 'Software QA Co-op',
       subtitle: 'London Computer Systems',
-      date: 'August 2024 - January 2025',
+      dates: ['August 2024 - January 2025'],
       image: 'assets/images/LCS.jpg',
       details: [
         'Reported 130+ bugs and defects, improving software quality and stability.',
@@ -41,7 +45,7 @@ export class ExperienceComponent implements AfterViewInit {
     {
       title: 'Games Supervisor',
       subtitle: 'Kings Island',
-      date: 'May 2023 - November 2024',
+      dates: ['May 2023 - November 2024'],
       image: 'assets/images/KingsIsland.webp',
       details: [
         'Collaborated on a team to supervise 50+ associates consecutively',

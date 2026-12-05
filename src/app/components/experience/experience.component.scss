@@ -72,6 +72,17 @@
   position: relative;
 }
 
+.experience-dates {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
 .flip-icon i {
   position: absolute;
   bottom: 10px;

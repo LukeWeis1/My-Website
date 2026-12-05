@@ -9,7 +9,9 @@
                 <div class="experience-card-text">
                     <h3>{{ card.title }}</h3>
                     <h5>{{ card.subtitle }}</h5>
-                    <h2>{{ card.date }}</h2>
+                    <div class="experience-dates">
+                        <h2 *ngFor="let dateRange of card.dates">{{ dateRange }}</h2>
+                    </div>
                 </div>
                 <div class="flip-icon"><i class="fas fa-repeat"></i></div>
             </div>
