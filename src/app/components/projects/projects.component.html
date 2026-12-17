@@ -10,9 +10,28 @@
       </div> 
       <div class="tab-content">
         <div *ngIf="selectedTab === 0" class="tab-panel">
+          <h3>DISCOVER VR Gaze Analytics</h3>
+          <div class="project-content">
+            <ng-container *ngTemplateOutlet="projectMedia; context: { tabIndex: 0 }"></ng-container>
+            <div class="project-text">
+              <h2>
+                Built for the Cintrifuse x Cincinnati Children’s Digital Health Hackathon, DISCOVER Gaze Insights helps medical educators understand where trainees focus their attention during virtual reality simulations. Cincinnati Children’s DISCOVER VR platform logs every object a headset points at, but raw exports often contain over 100,000 noisy rows filled with idle headsets, walls, and virtual hands. Because those logs are unreadable on their own, instructors previously had to watch sessions and take debriefing notes by hand.
+                <br><br>
+                To solve this, our Python and FastAPI backend automatically cleans uploaded CSV, TSV, or Excel gaze logs by removing idle time and non-clinical background objects, then groups the remaining data into individual sessions and team runs. Using either a custom mapping file or the Anthropic Claude API, every tracked object is sorted into five clear clinical categories: Reference, Patient Assessment, Vital Sign Monitor, Equipment &amp; Interventions, and Communication.
+                <br><br>
+                The interactive dashboard, built with React, TypeScript, D3.js, and Tailwind CSS, turns that cleaned data into visual timelines that are easy to explore. Educators can see how a whole team’s attention moves over time on zoomable swim-lane charts, spot gaps when no one was watching the patient or vital sign monitor, scrub through the session second by second, or drill down into specific medical tools and export charts as PNG or JSON.
+                <br><br>
+                For one-on-one debriefing, the Learner Report Card tracks key habits like how quickly a student checked the patient and monitor, how long they spent in each category, and where their attention shifted next. When paired with an expert clinician’s benchmark recording, an automated Claude API evaluation compares the two timelines across a five-part clinical rubric to generate suggested grades, timestamped observations, missed checks, tailored debriefing questions, and printable PDF reports.
+                <br><br>
+                The code for this project can be found on GitHub <a href="https://github.com/xiuxiu06/DISCOVER-eye-gaze-summary" target="_blank" rel="noopener">here</a>.
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div *ngIf="selectedTab === 1" class="tab-panel">
           <h3>MedMimic</h3>
           <div class="project-content">
-            <img src="assets/images/MedMimic.png" alt="MedMimic" />
+            <ng-container *ngTemplateOutlet="projectMedia; context: { tabIndex: 1 }"></ng-container>
             <div class="project-text">
               <h2>
                 Built for MakeUC 2026, where it won <strong>Best Use of the Gemini API</strong>, MedMimic is an interactive clinical interview simulator designed for healthcare students. Users step into the role of a clinician conducting psychiatric interviews with an AI-powered patient in real time, either by voice through Gemini Live or by text, complete with lip-synced avatars, clinical orders, and risk assessment workflows.
@@ -28,10 +47,10 @@
             </div>
           </div>
         </div>
-        <div *ngIf="selectedTab === 1" class="tab-panel">
+        <div *ngIf="selectedTab === 2" class="tab-panel">
           <h3>Personal Website</h3>
           <div class="project-content">
-            <img src="assets/images/PersonalWebsite.png" alt="Personal Website" />
+            <ng-container *ngTemplateOutlet="projectMedia; context: { tabIndex: 2 }"></ng-container>
             <div class="project-text">
               <h2>
                 This personal website was developed as a modern single-page application using Angular, designed to provide a clean, intuitive, and professional browsing experience. The navigation dynamically highlights the active section as users scroll, implemented through an Intersection Observer, offering seamless visual cues that enhance usability and orientation throughout the site.
@@ -49,10 +68,10 @@
             </div>
           </div>
         </div>
-        <div *ngIf="selectedTab === 2" class="tab-panel">
+        <div *ngIf="selectedTab === 3" class="tab-panel">
           <h3> Autonomous Warehouse Robot</h3>
           <div class="project-content">
-            <img src="assets/images/WarehouseRobot.jpg" alt="Personal Website" />
+            <ng-container *ngTemplateOutlet="projectMedia; context: { tabIndex: 3 }"></ng-container>
             <div class="project-text">
               <h2>
                 During an engineering design course at the University of Cincinnati, our team developed an autonomous warehouse robot capable of navigating aisles, scanning barcodes, avoiding obstacles, and transporting containers to designated locations. The goal was to design a robot that could operate efficiently and accurately within a warehouse environment, simulating real-world logistics automation challenges. The project involved iterative mechanical design, sensor integration, and system programming to create a reliable, task-oriented robot.
@@ -82,10 +101,10 @@
             </div>
           </div>
         </div>
-        <div *ngIf="selectedTab === 3" class="tab-panel">
+        <div *ngIf="selectedTab === 4" class="tab-panel">
           <h3> Autonomous Terrain-Navigating Sorting Robot</h3>
           <div class="project-content">
-            <img src="assets/images/LegoRobot.jpg" alt="Personal Website" />
+            <ng-container *ngTemplateOutlet="projectMedia; context: { tabIndex: 4 }"></ng-container>
             <div class="project-text">
               <h2>
                 As part of an engineering design course at the University of Cincinnati, our team developed an autonomous Lego robot designed to navigate uneven terrain, recognize visual cues, and sort payloads by weight for a simulated carbon sequestration and disaster clean-up scenario. Drawing inspiration from the movement of ants, squirrels, and turtles, we applied biomimicry principles to guide the robot’s walking mechanism, allowing it to operate effectively on rough surfaces without the use of wheels or GPS.
@@ -97,6 +116,130 @@
                 The project culminated in a successful final demonstration, where the robot autonomously navigated a predefined course, detected and lifted containers, and sorted them by weight. Through this experience, I not only deepened my technical skills in programming and system integration but also strengthened my understanding of teamwork, iterative design, and the human impact of engineering solutions.
               </h2>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ng-template #projectMedia let-tabIndex="tabIndex">
+      <div class="project-media" *ngIf="tabs[tabIndex]?.images?.length">
+        <div
+          class="project-image-frame"
+          (click)="openLightbox(tabIndex)"
+          role="button"
+          tabindex="0"
+          (keydown.enter)="openLightbox(tabIndex)"
+          (keydown.space)="$event.preventDefault(); openLightbox(tabIndex)"
+          [attr.aria-label]="'Click to expand screenshot for ' + tabs[tabIndex].title"
+        >
+          <img
+            [src]="getCurrentImage(tabIndex).src"
+            [alt]="getCurrentImage(tabIndex).alt"
+          />
+          <span class="expand-badge" title="Click to expand">
+            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+          </span>
+          <button
+            *ngIf="tabs[tabIndex].images.length > 1"
+            type="button"
+            class="carousel-btn prev"
+            (click)="prevInlineImage(tabIndex, $event)"
+            aria-label="Previous screenshot"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button
+            *ngIf="tabs[tabIndex].images.length > 1"
+            type="button"
+            class="carousel-btn next"
+            (click)="nextInlineImage(tabIndex, $event)"
+            aria-label="Next screenshot"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="inline-carousel-footer" *ngIf="tabs[tabIndex].images.length > 1">
+          <div class="carousel-dots">
+            <button
+              *ngFor="let img of tabs[tabIndex].images; let imgIdx = index"
+              type="button"
+              class="carousel-dot"
+              [class.active]="currentImageIndex[tabIndex] === imgIdx"
+              (click)="setInlineImage(tabIndex, imgIdx, $event)"
+              [attr.aria-label]="'View screenshot ' + (imgIdx + 1) + ' of ' + tabs[tabIndex].images.length"
+            ></button>
+          </div>
+          <p class="inline-caption" *ngIf="getCurrentImage(tabIndex).caption">
+            {{ getCurrentImage(tabIndex).caption }}
+          </p>
+        </div>
+      </div>
+    </ng-template>
+
+    <div
+      *ngIf="isLightboxOpen && activeLightboxImage"
+      class="lightbox-overlay"
+      (click)="closeLightbox()"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="tabs[lightboxTabIndex].title + ' expanded screenshot'"
+    >
+      <button
+        type="button"
+        class="lightbox-close"
+        (click)="closeLightbox()"
+        aria-label="Close expanded view"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-stage" (click)="$event.stopPropagation()">
+        <button
+          *ngIf="activeLightboxImages.length > 1"
+          type="button"
+          class="lightbox-nav prev"
+          (click)="prevLightboxImage($event)"
+          aria-label="Previous image"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <img
+          class="lightbox-image"
+          [src]="activeLightboxImage.src"
+          [alt]="activeLightboxImage.alt"
+        />
+
+        <button
+          *ngIf="activeLightboxImages.length > 1"
+          type="button"
+          class="lightbox-nav next"
+          (click)="nextLightboxImage($event)"
+          aria-label="Next image"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div
+        class="lightbox-footer"
+        *ngIf="activeLightboxImages.length > 1 || activeLightboxImage.caption"
+        (click)="$event.stopPropagation()"
+      >
+        <p class="lightbox-caption" *ngIf="activeLightboxImage.caption">
+          {{ activeLightboxImage.caption }}
+        </p>
+        <div class="lightbox-controls" *ngIf="activeLightboxImages.length > 1">
+          <span class="lightbox-counter">{{ lightboxImageIndex + 1 }} / {{ activeLightboxImages.length }}</span>
+          <div class="carousel-dots lightbox-dots">
+            <button
+              *ngFor="let img of activeLightboxImages; let imgIdx = index"
+              type="button"
+              class="carousel-dot"
+              [class.active]="lightboxImageIndex === imgIdx"
+              (click)="setLightboxImage(imgIdx, $event)"
+              [attr.aria-label]="'View screenshot ' + (imgIdx + 1) + ' of ' + activeLightboxImages.length"
+            ></button>
           </div>
         </div>
       </div>
