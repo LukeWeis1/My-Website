@@ -63,7 +63,33 @@ export class ProjectsComponent implements OnDestroy {
       images: [
         {
           src: 'assets/images/MedMimic.png',
-          alt: 'MedMimic Clinical Interview Simulator'
+          alt: 'MedMimic Live Clinical Encounter',
+          caption: 'Live Encounter: Real-time Gemini voice and text psychiatric interview with dynamic patient trust, unlocked disclosures, and risk assessment tools'
+        },
+        {
+          src: 'assets/images/MedMimic-Briefing.png',
+          alt: 'MedMimic Case Briefing and Intake',
+          caption: 'Case Briefing: Patient intake summary, clinical objectives, and an overview of the interview, rewind, and feedback workflow'
+        },
+        {
+          src: 'assets/images/MedMimic-CustomPatient.png',
+          alt: 'MedMimic Custom Standardized Patient Generator',
+          caption: 'Custom Patient Generator: Create new AI standardized patients with custom clinical presentations, temperaments, and Gemini Live voices'
+        },
+        {
+          src: 'assets/images/MedMimic-EncounterComplete.png',
+          alt: 'MedMimic Encounter Complete Summary',
+          caption: 'Encounter Summary: End-of-session outcome showing final trust, unlocked disclosures, and quick options to rewind to a checkpoint or open the debrief'
+        },
+        {
+          src: 'assets/images/MedMimic-Debrief.png',
+          alt: 'MedMimic Scored Debrief and Clinical Citations',
+          caption: 'Scored Debrief: Decision timeline with saved checkpoints, rubric scores, and feedback citing published clinical guidelines (SAFE-T, C-SSRS, OARS)'
+        },
+        {
+          src: 'assets/images/MedMimic-Compare.png',
+          alt: 'MedMimic Side-by-Side Checkpoint Comparison',
+          caption: 'Checkpoint Comparison: Branching timeline comparing an original run against a rewound run from the same decision checkpoint side by side'
         }
       ]
     },
