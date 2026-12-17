@@ -13,6 +13,7 @@ export class ProjectsComponent implements OnDestroy{
   isWarehouseRobotPdfVisible = false;
 
   tabs = [
+    { title: 'MedMimic' },
     { title: 'Personal Website' },
     { title: 'Autonomous Warehouse Robot' },
     { title: 'Autonomous Terrain-Navigating Sorting Robot' },

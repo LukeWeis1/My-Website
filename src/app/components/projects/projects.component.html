@@ -10,6 +10,25 @@
       </div> 
       <div class="tab-content">
         <div *ngIf="selectedTab === 0" class="tab-panel">
+          <h3>MedMimic</h3>
+          <div class="project-content">
+            <img src="assets/images/MedMimic.png" alt="MedMimic" />
+            <div class="project-text">
+              <h2>
+                Built for MakeUC 2026, where it won <strong>Best Use of the Gemini API</strong>, MedMimic is an interactive clinical interview simulator designed for healthcare students. Users step into the role of a clinician conducting psychiatric interviews with an AI-powered patient in real time, either by voice through Gemini Live or by text, complete with lip-synced avatars, clinical orders, and risk assessment workflows.
+                <br><br>
+                At the core of the simulation is a dynamic trust engine that classifies each clinician response in real time for communication behaviors such as empathy, reflection, dismissiveness, or direct risk inquiry. As the patient’s trust score shifts from 0 to 100, it controls which clinical disclosures the patient is willing to reveal and shapes their tone throughout the encounter. MedMimic also saves checkpoints throughout the interview so users can return to a pivotal moment, retry the scenario from that checkpoint with a different approach, and compare their results across both runs side by side.
+                <br><br>
+                After each encounter, MedMimic generates a scored debrief out of 100 grounded in published clinical frameworks, including C-SSRS, SAFE-T, PHQ-9, and OARS, using Retrieval-Augmented Generation (RAG) with Gemini embeddings. Users can also generate custom patient cases with varying conditions and temperaments to practice a wide range of scenarios.
+                <br><br>
+                The application is built with Next.js, React, TypeScript, and Tailwind CSS, backed by Supabase Postgres with Row-Level Security and Auth0 role-based authentication to support student and instructor classroom workflows, and deployed on Vercel. Together, the project combines my interests in software engineering and medicine to create a realistic, evidence-based training tool.
+                <br><br>
+                Try the live app <a href="https://www.medmimic.us/" target="_blank" rel="noopener">here</a>, or view the code on GitHub <a href="https://github.com/xiuxiu06/MedMimic" target="_blank" rel="noopener">here</a>.
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div *ngIf="selectedTab === 1" class="tab-panel">
           <h3>Personal Website</h3>
           <div class="project-content">
             <img src="assets/images/PersonalWebsite.png" alt="Personal Website" />
@@ -30,7 +49,7 @@
             </div>
           </div>
         </div>
-        <div *ngIf="selectedTab === 1" class="tab-panel">
+        <div *ngIf="selectedTab === 2" class="tab-panel">
           <h3> Autonomous Warehouse Robot</h3>
           <div class="project-content">
             <img src="assets/images/WarehouseRobot.jpg" alt="Personal Website" />
@@ -63,7 +82,7 @@
             </div>
           </div>
         </div>
-        <div *ngIf="selectedTab === 2" class="tab-panel">
+        <div *ngIf="selectedTab === 3" class="tab-panel">
           <h3> Autonomous Terrain-Navigating Sorting Robot</h3>
           <div class="project-content">
             <img src="assets/images/LegoRobot.jpg" alt="Personal Website" />
