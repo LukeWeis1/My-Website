@@ -4,9 +4,12 @@
             <img [src]="card.image" [alt]="card.title" />
         </div>
         <div class="involvement-card-text">
-            <h3>{{ card.title }}</h3>
-            <h2><strong>{{ card.date }}</strong></h2>
-            <h2>{{card.details}}</h2>
+            <div class="involvement-header">
+                <h3>{{ card.title }}</h3>
+                <h5>{{ card.role }}</h5>
+                <p class="involvement-date">{{ card.date }}</p>
+            </div>
+            <p class="involvement-details">{{ card.details }}</p>
         </div>
     </div>
 </div>
